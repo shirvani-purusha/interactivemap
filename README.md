@@ -10,7 +10,7 @@ its evidence, and its operationalization.
 
 ## Live demo
 
-Hosted via GitHub Pages: **<https://purushashirvani.github.io/interactivemap/>**
+Hosted via GitHub Pages: **<https://shirvani-purusha.github.io/interactivemap/>**
 (published automatically from `main` by `.github/workflows/deploy.yml`).
 
 ## Run it
