@@ -8,6 +8,11 @@ map grows from an empty canvas into a complete chain — from a catastrophic ris
 through a causal pathway and a bottleneck, into an intervention, its logic model,
 its evidence, and its operationalization.
 
+## Live demo
+
+Hosted via GitHub Pages: **<https://purushashirvani.github.io/interactivemap/>**
+(published automatically from `main` by `.github/workflows/deploy.yml`).
+
 ## Run it
 
 ```bash
